@@ -8,7 +8,7 @@ Coming from a technical engineering background, I build interactive web experien
 
 ### 🚀 Featured Projects
 - ⚔️ **[DRAKWAR™ / Severná Ozvena](https://sites.google.com/view/drakwar-severna-ozvena)** – Immersive web presentation and storytelling hub merging Nordic aesthetics with modern frontend design.
-- 🏆 **[MicroHabits Champions](https://sites.google.com/view/microhabits-3d-ai-3000/domov)** – 3D micro-habit tracker featuring an AI coach, 7 health pillars, and instant certificates.
+- 🏆 **[MicroHabits Champions](https://github.com/vladimir190-cmyk/microhabits-champions)** – 3D micro-habit tracker featuring an AI coach, 7 health pillars, and instant certificates.an AI coach, 7 health pillars, and instant certificates.
 - ⚛️ **[Chrono](https://github.com/vladimir190-cmyk/chrono)** – Futuristic 3D quantum puzzle game built for logic and sci-fi enthusiasts.
 
 ---
