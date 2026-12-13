@@ -2,8 +2,7 @@
 
 **Frontend Developer • AI Music Producer • Digital Storyteller**
 
-Coming from a technical engineering background, I build interactive web experiences, gamified tools, and atmospheric AI-driven audio-visual worlds inspired by European history and Nordic mythology.
-
+Combining hands-on technical skills with creative storytelling, I build interactive web experiences, gamified tools, and atmospheric AI-driven audio-visual worlds inspired by European history and Nordic mythology.
 ---
 
 ### 🚀 Featured Projects
