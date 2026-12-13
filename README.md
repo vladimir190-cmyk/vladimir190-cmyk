@@ -3,7 +3,7 @@
 **Frontend Developer • AI Music Producer • Digital Storyteller**
 
 Combining hands-on technical skills with creative storytelling, I build interactive web experiences, gamified tools, and atmospheric AI-driven audio-visual worlds inspired by European history and Nordic mythology.
----
+
 
 ### 🚀 Featured Projects
 - ⚔️ **[DRAKWAR™ / Severná Ozvena](https://vladimir190-cmyk.github.io/drakwar/)** – Web with Nordic merch (t-shirts), AI videos, and storytelling merging Nordic aesthetics with modern frontend design.
